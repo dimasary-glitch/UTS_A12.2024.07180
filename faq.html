@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Dunia Pemancing</title>
+    <meta name="description"
+        content="Halaman FAQ tentang kegiatan dan produk pemancingan. Temukan jawaban atas pertanyaan umum dari komunitas memancing.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #cce7ff;
+            color: #003366;
+        }
+
+        nav.navbar {
+            background-color: #007bff;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 4rem 0;
+        }
+
+        .hero h1 {
+            font-weight: 600;
+        }
+
+        .accordion-button {
+            background-color: #cce7ff;
+            color: #003366;
+            font-weight: 500;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #b3d9ff;
+            color: #002244;
+        }
+
+        .accordion-item {
+            border: none;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            padding: 2rem 0;
+        }
+
+        .btn-custom {
+            background-color: #007bff;
+            border: none;
+            color: white;
+        }
+
+        .btn-custom:hover {
+            background-color: #0056b3;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #clock {
+            font-weight: 600;
+            color: #ffdd57;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-fish"></i> Dunia Pemancing</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tips">Tips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                    <li class="nav-item"><a class="nav-link" href="promo.html">Promo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero text-center animate-fade-in">
+        <div class="container">
+            <h1>Pertanyaan yang Sering Diajukan</h1>
+            <p class="lead">Temukan jawaban atas berbagai hal seputar dunia memancing, peralatan, dan komunitas kami.
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">FAQ seputar Pemancingan</h2>
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item animate-fade-in">
+                    <h2 class="accordion-header" id="faq1">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse1">
+                            Apa saja perlengkapan dasar untuk memancing bagi pemula?
+                        </button>
+                    </h2>
+                    <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Peralatan dasar meliputi joran, reel, kail, tali pancing, umpan, dan ember kecil. Pemula
+                            disarankan memilih joran ringan dengan reel sederhana.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item animate-fade-in">
+                    <h2 class="accordion-header" id="faq2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse2">
+                            Di mana lokasi terbaik untuk memancing air tawar di Indonesia?
+                        </button>
+                    </h2>
+                    <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Beberapa lokasi populer adalah Waduk Jatiluhur, Danau Toba, Rawa Pening, dan Sungai Kapuas.
+                            Setiap tempat memiliki karakteristik ikan yang berbeda.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item animate-fade-in">
+                    <h2 class="accordion-header" id="faq3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse3">
+                            Bagaimana cara memilih umpan yang efektif?
+                        </button>
+                    </h2>
+                    <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Umpan tergantung jenis ikan. Untuk ikan mas, gunakan pelet atau roti; untuk ikan nila,
+                            gunakan cacing atau jangkrik; dan untuk ikan laut, udang atau ikan kecil.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item animate-fade-in">
+                    <h2 class="accordion-header" id="faq4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse4">
+                            Apakah ada komunitas memancing yang bisa saya ikuti?
+                        </button>
+                    </h2>
+                    <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Ya, kami memiliki komunitas “Dunia Pemancing Indonesia” di berbagai daerah. Anda bisa
+                            mendaftar melalui halaman <a href="index.html#kontak">Kontak</a> untuk bergabung.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item animate-fade-in">
+                    <h2 class="accordion-header" id="faq5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse5">
+                            Bagaimana cara merawat joran agar tahan lama?
+                        </button>
+                    </h2>
+                    <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Setelah digunakan, bilas joran dengan air bersih, keringkan sepenuhnya, dan simpan di tempat
+                            kering. Hindari paparan sinar matahari langsung dan air asin berlebih.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dunia Pemancing. Dimas Arya Pratama (A12.2024.07180).</p>
+            <p>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+            </p>
+            <p>Waktu saat ini: <span id="clock"></span></p>
+            <a href="index.html" class="btn btn-custom mt-2"><i class="fas fa-arrow-left"></i> Kembali ke Beranda</a>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        // Jam real-time di footer
+        function updateClock() {
+            const now = new Date();
+            const options = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            document.getElementById('clock').textContent = now.toLocaleTimeString('id-ID', options);
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Animasi saat scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('animate-fade-in');
+            });
+        });
+        document.querySelectorAll('.card').forEach(el => observer.observe(el));
+    </script>
+            
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
